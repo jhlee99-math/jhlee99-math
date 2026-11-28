@@ -1,5 +1,3 @@
-# Applied Mathematics & Scientific Machine Learning
-
 **M.S. student in Computational and Applied Mathematics · University of Chicago**
 
 I study long-time behavior of interacting particle systems. My broader interests include stochastic PDEs, optimal transport, and numerical methods for sampling.
