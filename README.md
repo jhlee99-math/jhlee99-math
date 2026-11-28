@@ -2,7 +2,7 @@
 
 **M.S. student in Computational and Applied Mathematics · University of Chicago**
 
-I study interacting particle systems, focusing on mean-field limits, fluctuations, and long-time behavior. My broader interests include stochastic PDEs, optimal transport, and numerical methods for sampling.
+I study long-time behavior of interacting particle systems. My broader interests include stochastic PDEs, optimal transport, and numerical methods for sampling.
 
 Previously, I developed deep learning systems for computational pathology and medical imaging.
 
